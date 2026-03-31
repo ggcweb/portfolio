@@ -513,6 +513,52 @@
       color: var(--ink-3);
     }
 
+    /* ── Live Sites Grid ──────────────────────────────── */
+    .sites-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1px;
+      background: var(--rule);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .site-card {
+      background: var(--white);
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: background 0.15s;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .site-card:hover { background: var(--bg); }
+    .site-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .site-name {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .site-arrow {
+      font-size: 0.9rem;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 0.15s;
+    }
+    .site-card:hover .site-arrow { transform: translate(2px, -2px); }
+    .site-desc {
+      font-size: 0.83rem;
+      color: var(--ink-2);
+      line-height: 1.6;
+      flex: 1;
+    }
+
     /* ── Reveal ───────────────────────────────────────── */
     .fade-in {
       opacity: 0;
@@ -872,11 +918,100 @@
   </div>
 </section>
 
+<!-- ── Live Client Work ────────────────────────────────── -->
+<section class="section">
+  <div class="wide">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Live client work</h2>
+    </div>
+    <p style="color:var(--ink-2);font-size:0.95rem;line-height:1.7;margin-bottom:36px;max-width:620px;">
+      8+ production applications built and deployed for real clients across New Hampshire.
+      All running on Next.js + Vercel.
+    </p>
+    <div class="sites-grid fade-in">
+
+      <a href="https://crawford-notch.vercel.app" target="_blank" class="site-card">
+        <div class="site-top">
+          <span class="site-name">Crawford Notch Campground</span>
+          <span class="site-arrow">↗</span>
+        </div>
+        <p class="site-desc">Campground management site with live reservation flows, employee scheduling, and integrated payroll tooling.</p>
+        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Reservations</span><span class="tag">Scheduling</span></div>
+      </a>
+
+      <a href="https://saco-river-motor-lodge.vercel.app" target="_blank" class="site-card">
+        <div class="site-top">
+          <span class="site-name">Saco River Motor Lodge</span>
+          <span class="site-arrow">↗</span>
+        </div>
+        <p class="site-desc">Hospitality site for a motor lodge property with booking information and guest-facing content.</p>
+        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Hospitality</span></div>
+      </a>
+
+      <a href="https://wm-cottages.vercel.app" target="_blank" class="site-card">
+        <div class="site-top">
+          <span class="site-name">WM Cottages</span>
+          <span class="site-arrow">↗</span>
+        </div>
+        <p class="site-desc">Property management and rental site for a cottage rental business.</p>
+        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Property Mgmt</span></div>
+      </a>
+
+      <a href="https://official-res-software.vercel.app" target="_blank" class="site-card">
+        <div class="site-top">
+          <span class="site-name">Reservation System</span>
+          <span class="site-arrow">↗</span>
+        </div>
+        <p class="site-desc">Full-stack reservation platform mockup with admin dashboard and booking management.</p>
+        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">SaaS</span><span class="tag">Admin</span></div>
+      </a>
+
+      <a href="https://exit-28-pizza.vercel.app" target="_blank" class="site-card">
+        <div class="site-top">
+          <span class="site-name">Exit 28 Pizza</span>
+          <span class="site-arrow">↗</span>
+        </div>
+        <p class="site-desc">Restaurant website for a local pizza shop with menu and contact information.</p>
+        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Food Service</span></div>
+      </a>
+
+      <a href="https://pnb-deli-eff.vercel.app" target="_blank" class="site-card">
+        <div class="site-top">
+          <span class="site-name">PNB Deli</span>
+          <span class="site-arrow">↗</span>
+        </div>
+        <p class="site-desc">Deli and food service website with menu, hours, and location information.</p>
+        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Food Service</span></div>
+      </a>
+
+      <a href="https://loyalty-program-opal.vercel.app" target="_blank" class="site-card">
+        <div class="site-top">
+          <span class="site-name">Guest Loyalty Program</span>
+          <span class="site-arrow">↗</span>
+        </div>
+        <p class="site-desc">Role-based loyalty and rewards system with real-time points tracking and in-person validation — improved guest engagement by 50%.</p>
+        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Auth</span><span class="tag">Real-time</span></div>
+      </a>
+
+      <a href="https://merrill-website.vercel.app" target="_blank" class="site-card">
+        <div class="site-top">
+          <span class="site-name">Merrill</span>
+          <span class="site-arrow">↗</span>
+        </div>
+        <p class="site-desc">Business website with modern design and content management.</p>
+        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Business</span></div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
 <!-- ── Experience ──────────────────────────────────────── -->
 <section id="experience" class="section">
   <div class="wide">
     <div class="section-header">
-      <span class="section-num">04</span>
+      <span class="section-num">05</span>
       <h2 class="section-title">Experience</h2>
     </div>
     <div class="exp-list fade-in">
@@ -923,7 +1058,7 @@
 <section class="section">
   <div class="wide">
     <div class="section-header">
-      <span class="section-num">05</span>
+      <span class="section-num">06</span>
       <h2 class="section-title">Education</h2>
     </div>
     <div class="edu-card fade-in">
