@@ -1,0 +1,9 @@
+.DS_Store
+HEAD
+config
+description
+hooks/
+info/
+objects/
+refs/
+index.lock
