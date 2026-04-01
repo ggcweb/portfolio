@@ -1,15 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Krishna Garg — Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,400&display=swap"
+    rel="stylesheet">
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; font-size: 16px; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
 
     :root {
       --white: #ffffff;
@@ -19,8 +32,10 @@
       --ink-2: #444444;
       --ink-3: #888888;
       --rule: #e5e5e3;
-      --accent: #1a6b57;        /* deep teal — professional, readable */
-      --accent-light: #eaf4f1;  /* tint for badges */
+      --accent: #1a6b57;
+      /* deep teal — professional, readable */
+      --accent-light: #eaf4f1;
+      /* tint for badges */
       --accent-mid: #2d9375;
       --tag-bg: #f2f2f0;
       --tag-text: #444444;
@@ -40,6 +55,7 @@
       margin: 0 auto;
       padding: 0 32px;
     }
+
     .wide {
       max-width: 1100px;
       margin: 0 auto;
@@ -54,6 +70,7 @@
       background: var(--white);
       border-bottom: 1px solid var(--rule);
     }
+
     .nav-inner {
       max-width: 1100px;
       margin: 0 auto;
@@ -63,6 +80,7 @@
       align-items: center;
       justify-content: space-between;
     }
+
     .nav-logo {
       font-family: 'Fraunces', serif;
       font-weight: 700;
@@ -71,11 +89,13 @@
       text-decoration: none;
       letter-spacing: -0.01em;
     }
+
     .nav-links {
       display: flex;
       gap: 32px;
       list-style: none;
     }
+
     .nav-links a {
       text-decoration: none;
       color: var(--ink-2);
@@ -83,7 +103,11 @@
       font-weight: 500;
       transition: color 0.15s;
     }
-    .nav-links a:hover { color: var(--accent); }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
     .nav-cta {
       background: var(--ink);
       color: var(--white) !important;
@@ -92,7 +116,11 @@
       font-size: 0.82rem !important;
       transition: background 0.15s !important;
     }
-    .nav-cta:hover { background: var(--accent) !important; color: var(--white) !important; }
+
+    .nav-cta:hover {
+      background: var(--accent) !important;
+      color: var(--white) !important;
+    }
 
     /* ── Hero ─────────────────────────────────────────── */
     #hero {
@@ -100,6 +128,7 @@
       border-bottom: 1px solid var(--rule);
       background: var(--white);
     }
+
     .hero-eyebrow {
       display: inline-flex;
       align-items: center;
@@ -111,13 +140,16 @@
       text-transform: uppercase;
       margin-bottom: 20px;
     }
+
     .hero-eyebrow::before {
       content: '';
       display: inline-block;
-      width: 6px; height: 6px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: var(--accent);
     }
+
     .hero-name {
       font-family: 'Fraunces', serif;
       font-size: clamp(2.8rem, 7vw, 5.5rem);
@@ -127,6 +159,7 @@
       color: var(--ink);
       margin-bottom: 24px;
     }
+
     .hero-desc {
       font-size: 1.15rem;
       color: var(--ink-2);
@@ -134,13 +167,19 @@
       line-height: 1.7;
       margin-bottom: 40px;
     }
-    .hero-desc strong { color: var(--ink); font-weight: 600; }
+
+    .hero-desc strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
     .hero-actions {
       display: flex;
       gap: 12px;
       flex-wrap: wrap;
       margin-bottom: 64px;
     }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -154,17 +193,25 @@
       cursor: pointer;
       border: none;
     }
+
     .btn-dark {
       background: var(--ink);
       color: var(--white);
     }
-    .btn-dark:hover { background: var(--accent); }
+
+    .btn-dark:hover {
+      background: var(--accent);
+    }
+
     .btn-outline {
       background: transparent;
       color: var(--ink);
       border: 1px solid var(--rule);
     }
-    .btn-outline:hover { border-color: var(--ink); }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+    }
 
     .hero-stats {
       display: flex;
@@ -173,6 +220,7 @@
       border-top: 1px solid var(--rule);
       flex-wrap: wrap;
     }
+
     .stat-num {
       font-family: 'Fraunces', serif;
       font-size: 2rem;
@@ -181,6 +229,7 @@
       line-height: 1;
       margin-bottom: 4px;
     }
+
     .stat-label {
       font-size: 0.78rem;
       color: var(--ink-3);
@@ -193,18 +242,21 @@
       padding: 80px 0;
       border-bottom: 1px solid var(--rule);
     }
+
     .section-header {
       display: flex;
       align-items: baseline;
       gap: 16px;
       margin-bottom: 48px;
     }
+
     .section-num {
       font-family: 'Fraunces', serif;
       font-style: italic;
       font-size: 0.9rem;
       color: var(--ink-3);
     }
+
     .section-title {
       font-family: 'Fraunces', serif;
       font-size: clamp(1.6rem, 3vw, 2.2rem);
@@ -220,20 +272,32 @@
       gap: 64px;
       align-items: start;
     }
+
     .about-body p {
       color: var(--ink-2);
       font-size: 1rem;
       line-height: 1.8;
       margin-bottom: 16px;
     }
-    .about-body p strong { color: var(--ink); font-weight: 600; }
-    .about-meta { display: flex; flex-direction: column; gap: 16px; }
+
+    .about-body p strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .about-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
     .meta-item {
       padding: 16px;
       background: var(--bg);
       border: 1px solid var(--rule);
       border-radius: 8px;
     }
+
     .meta-label {
       font-size: 0.72rem;
       font-weight: 600;
@@ -242,16 +306,28 @@
       color: var(--ink-3);
       margin-bottom: 4px;
     }
+
     .meta-value {
       font-size: 0.95rem;
       font-weight: 600;
       color: var(--ink);
     }
-    .meta-sub { font-size: 0.82rem; color: var(--ink-3); margin-top: 2px; }
+
+    .meta-sub {
+      font-size: 0.82rem;
+      color: var(--ink-3);
+      margin-top: 2px;
+    }
 
     /* ── Skills ───────────────────────────────────────── */
-    .skills-group { margin-bottom: 40px; }
-    .skills-group:last-child { margin-bottom: 0; }
+    .skills-group {
+      margin-bottom: 40px;
+    }
+
+    .skills-group:last-child {
+      margin-bottom: 0;
+    }
+
     .skills-group-title {
       font-size: 0.78rem;
       font-weight: 600;
@@ -262,7 +338,13 @@
       padding-bottom: 8px;
       border-bottom: 1px solid var(--rule);
     }
-    .tag-row { display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
     .tag {
       background: var(--tag-bg);
       color: var(--tag-text);
@@ -274,11 +356,13 @@
       font-weight: 500;
       transition: all 0.15s;
     }
+
     .tag:hover {
       background: var(--accent-light);
       border-color: var(--accent);
       color: var(--accent);
     }
+
     .tag-accent {
       background: var(--accent-light);
       color: var(--accent);
@@ -286,13 +370,26 @@
     }
 
     /* ── Projects ─────────────────────────────────────── */
-    .project-list { display: flex; flex-direction: column; gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+    .project-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      background: var(--rule);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
     .project-item {
       background: var(--white);
       padding: 32px;
       transition: background 0.15s;
     }
-    .project-item:hover { background: var(--bg); }
+
+    .project-item:hover {
+      background: var(--bg);
+    }
+
     .project-top {
       display: flex;
       justify-content: space-between;
@@ -300,11 +397,13 @@
       gap: 16px;
       margin-bottom: 8px;
     }
+
     .project-name {
       font-size: 1.05rem;
       font-weight: 600;
       color: var(--ink);
     }
+
     .project-period {
       font-size: 0.78rem;
       color: var(--ink-3);
@@ -312,6 +411,7 @@
       flex-shrink: 0;
       font-weight: 500;
     }
+
     .project-desc {
       font-size: 0.9rem;
       color: var(--ink-2);
@@ -319,10 +419,12 @@
       margin-bottom: 16px;
       max-width: 680px;
     }
+
     .project-bullets {
       list-style: none;
       margin-bottom: 16px;
     }
+
     .project-bullets li {
       font-size: 0.87rem;
       color: var(--ink-2);
@@ -330,6 +432,7 @@
       position: relative;
       line-height: 1.6;
     }
+
     .project-bullets li::before {
       content: '—';
       position: absolute;
@@ -337,6 +440,7 @@
       color: var(--accent);
       font-size: 0.8rem;
     }
+
     .project-footer {
       display: flex;
       align-items: center;
@@ -344,6 +448,7 @@
       gap: 12px;
       flex-wrap: wrap;
     }
+
     .project-link-out {
       font-size: 0.82rem;
       font-weight: 500;
@@ -354,40 +459,60 @@
       gap: 4px;
       transition: opacity 0.15s;
     }
-    .project-link-out:hover { opacity: 0.7; }
+
+    .project-link-out:hover {
+      opacity: 0.7;
+    }
 
     /* ── Experience ───────────────────────────────────── */
-    .exp-list { display: flex; flex-direction: column; gap: 40px; }
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
     .exp-item {
       display: grid;
       grid-template-columns: 200px 1fr;
       gap: 32px;
     }
-    .exp-meta { padding-top: 2px; }
+
+    .exp-meta {
+      padding-top: 2px;
+    }
+
     .exp-company {
       font-weight: 600;
       font-size: 0.9rem;
       color: var(--ink);
       margin-bottom: 2px;
     }
+
     .exp-period {
       font-size: 0.78rem;
       color: var(--ink-3);
       margin-bottom: 6px;
       font-weight: 500;
     }
+
     .exp-location {
       font-size: 0.78rem;
       color: var(--ink-3);
     }
+
     .exp-body {}
+
     .exp-role {
       font-size: 1.05rem;
       font-weight: 600;
       color: var(--ink);
       margin-bottom: 12px;
     }
-    .exp-bullets { list-style: none; }
+
+    .exp-bullets {
+      list-style: none;
+    }
+
     .exp-bullets li {
       font-size: 0.88rem;
       color: var(--ink-2);
@@ -395,6 +520,7 @@
       position: relative;
       line-height: 1.65;
     }
+
     .exp-bullets li::before {
       content: '—';
       position: absolute;
@@ -402,7 +528,11 @@
       color: var(--ink-3);
       font-size: 0.8rem;
     }
-    .exp-accent { color: var(--accent); font-weight: 600; }
+
+    .exp-accent {
+      color: var(--accent);
+      font-weight: 600;
+    }
 
     /* ── Education ────────────────────────────────────── */
     .edu-card {
@@ -416,6 +546,7 @@
       border-radius: 10px;
       flex-wrap: wrap;
     }
+
     .edu-school-name {
       font-family: 'Fraunces', serif;
       font-size: 1.4rem;
@@ -423,13 +554,23 @@
       letter-spacing: -0.02em;
       margin-bottom: 4px;
     }
+
     .edu-degree {
       font-size: 0.9rem;
       color: var(--ink-2);
       margin-bottom: 4px;
     }
-    .edu-details { font-size: 0.82rem; color: var(--ink-3); }
-    .edu-gpa-block { text-align: right; flex-shrink: 0; }
+
+    .edu-details {
+      font-size: 0.82rem;
+      color: var(--ink-3);
+    }
+
+    .edu-gpa-block {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
     .edu-gpa {
       font-family: 'Fraunces', serif;
       font-size: 2.8rem;
@@ -438,6 +579,7 @@
       color: var(--accent);
       letter-spacing: -0.02em;
     }
+
     .edu-gpa-label {
       font-size: 0.72rem;
       font-weight: 600;
@@ -448,7 +590,10 @@
     }
 
     /* ── Contact ──────────────────────────────────────── */
-    #contact { padding: 80px 0 100px; }
+    #contact {
+      padding: 80px 0 100px;
+    }
+
     .contact-heading {
       font-family: 'Fraunces', serif;
       font-size: clamp(1.8rem, 4vw, 2.8rem);
@@ -456,6 +601,7 @@
       letter-spacing: -0.02em;
       margin-bottom: 12px;
     }
+
     .contact-sub {
       font-size: 1rem;
       color: var(--ink-2);
@@ -463,11 +609,13 @@
       line-height: 1.7;
       margin-bottom: 36px;
     }
+
     .contact-row {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
     }
+
     .contact-chip {
       display: inline-flex;
       align-items: center;
@@ -482,6 +630,7 @@
       background: var(--white);
       transition: all 0.15s;
     }
+
     .contact-chip:hover {
       border-color: var(--accent);
       color: var(--accent);
@@ -493,6 +642,7 @@
       border-top: 1px solid var(--rule);
       background: var(--white);
     }
+
     .footer-inner {
       max-width: 1100px;
       margin: 0 auto;
@@ -503,11 +653,13 @@
       flex-wrap: wrap;
       gap: 8px;
     }
+
     .footer-name {
       font-weight: 600;
       font-size: 0.85rem;
       color: var(--ink);
     }
+
     .footer-copy {
       font-size: 0.8rem;
       color: var(--ink-3);
@@ -523,6 +675,7 @@
       border-radius: 10px;
       overflow: hidden;
     }
+
     .site-card {
       background: var(--white);
       padding: 24px;
@@ -533,25 +686,35 @@
       flex-direction: column;
       gap: 10px;
     }
-    .site-card:hover { background: var(--bg); }
+
+    .site-card:hover {
+      background: var(--bg);
+    }
+
     .site-top {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
       gap: 8px;
     }
+
     .site-name {
       font-size: 0.95rem;
       font-weight: 600;
       color: var(--ink);
     }
+
     .site-arrow {
       font-size: 0.9rem;
       color: var(--accent);
       flex-shrink: 0;
       transition: transform 0.15s;
     }
-    .site-card:hover .site-arrow { transform: translate(2px, -2px); }
+
+    .site-card:hover .site-arrow {
+      transform: translate(2px, -2px);
+    }
+
     .site-desc {
       font-size: 0.83rem;
       color: var(--ink-2);
@@ -565,6 +728,7 @@
       transform: translateY(16px);
       transition: opacity 0.5s ease, transform 0.5s ease;
     }
+
     .fade-in.visible {
       opacity: 1;
       transform: translateY(0);
@@ -572,546 +736,586 @@
 
     /* ── Responsive ───────────────────────────────────── */
     @media (max-width: 720px) {
-      .about-grid { grid-template-columns: 1fr; gap: 40px; }
-      .exp-item { grid-template-columns: 1fr; gap: 8px; }
-      .hero-stats { gap: 32px; }
-      .nav-links { display: none; }
-      .edu-gpa-block { text-align: left; }
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .exp-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .hero-stats {
+        gap: 32px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .edu-gpa-block {
+        text-align: left;
+      }
     }
   </style>
 </head>
+
 <body>
 
-<!-- ── Nav ────────────────────────────────────────────── -->
-<header>
-  <div class="nav-inner">
-    <a href="#hero" class="nav-logo">Krishna Garg</a>
-    <nav>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="mailto:kgarg1675@gmail.com" class="nav-cta">Get in touch</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<!-- ── Hero ───────────────────────────────────────────── -->
-<section id="hero">
-  <div class="container">
-    <div class="hero-eyebrow">Available for full-time roles</div>
-    <h1 class="hero-name">Software<br/>Engineer.</h1>
-    <p class="hero-desc">
-      I build <strong>full-stack web applications</strong> and <strong>data engineering pipelines</strong>
-      that ship to real users. BS/MS CS candidate at WPI with 3+ years of production experience
-      across 8+ deployed client apps.
-    </p>
-    <div class="hero-actions">
-      <a href="#projects" class="btn btn-dark">See my work</a>
-      <a href="mailto:kgarg1675@gmail.com" class="btn btn-outline">kgarg1675@gmail.com</a>
-    </div>
-    <div class="hero-stats">
-      <div>
-        <div class="stat-num">8+</div>
-        <div class="stat-label">Apps shipped</div>
-      </div>
-      <div>
-        <div class="stat-num">3.94</div>
-        <div class="stat-label">GPA at WPI</div>
-      </div>
-      <div>
-        <div class="stat-num">3+</div>
-        <div class="stat-label">Years experience</div>
-      </div>
-      <div>
-        <div class="stat-num">5</div>
-        <div class="stat-label">Major projects</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── About ──────────────────────────────────────────── -->
-<section id="about" class="section">
-  <div class="wide">
-    <div class="section-header">
-      <span class="section-num">01</span>
-      <h2 class="section-title">About me</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-body fade-in">
-        <p>
-          I'm a <strong>BS/MS Computer Science candidate at WPI</strong> (GPA 3.94) with hands-on experience
-          in distributed systems, big data processing, and production full-stack web development.
-        </p>
-        <p>
-          Through my freelance practice, I've designed and shipped <strong>8+ production applications</strong>
-          for hospitality, food service, and property management clients — handling everything
-          from database schema design to Stripe payment integration, CI/CD pipelines,
-          and E2E test coverage.
-        </p>
-        <p>
-          I'm comfortable owning projects end-to-end. I like working close to the problem,
-          writing code that's easy to change, and building things that actually get used.
-          Currently looking for a <strong>full-time software engineering role</strong> where I can
-          contribute from day one.
-        </p>
-      </div>
-      <div class="about-meta fade-in">
-        <div class="meta-item">
-          <div class="meta-label">Education</div>
-          <div class="meta-value">WPI — BS/MS Computer Science</div>
-          <div class="meta-sub">GPA 3.94 · Worcester, MA</div>
-        </div>
-        <div class="meta-item">
-          <div class="meta-label">Location</div>
-          <div class="meta-value">Worcester, MA</div>
-          <div class="meta-sub">Open to relocation</div>
-        </div>
-        <div class="meta-item">
-          <div class="meta-label">Looking for</div>
-          <div class="meta-value">Full-time SWE roles</div>
-          <div class="meta-sub">Full-stack · Data Engineering · Backend</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Skills ─────────────────────────────────────────── -->
-<section id="skills" class="section">
-  <div class="wide">
-    <div class="section-header">
-      <span class="section-num">02</span>
-      <h2 class="section-title">Skills</h2>
-    </div>
-    <div class="fade-in">
-
-      <div class="skills-group">
-        <div class="skills-group-title">Languages</div>
-        <div class="tag-row">
-          <span class="tag tag-accent">TypeScript</span>
-          <span class="tag tag-accent">Python</span>
-          <span class="tag tag-accent">Java</span>
-          <span class="tag">JavaScript</span>
-          <span class="tag">SQL</span>
-          <span class="tag">C</span>
-          <span class="tag">C++</span>
-          <span class="tag">HTML / CSS</span>
-        </div>
-      </div>
-
-      <div class="skills-group">
-        <div class="skills-group-title">Web</div>
-        <div class="tag-row">
-          <span class="tag tag-accent">Next.js</span>
-          <span class="tag tag-accent">React</span>
-          <span class="tag">Node.js</span>
-          <span class="tag">Express</span>
-          <span class="tag">tRPC</span>
-          <span class="tag">Flask</span>
-          <span class="tag">Tailwind CSS</span>
-          <span class="tag">ShadCN</span>
-        </div>
-      </div>
-
-      <div class="skills-group">
-        <div class="skills-group-title">Databases &amp; ORMs</div>
-        <div class="tag-row">
-          <span class="tag tag-accent">PostgreSQL</span>
-          <span class="tag">Supabase</span>
-          <span class="tag">Prisma ORM</span>
-          <span class="tag">Drizzle ORM</span>
-          <span class="tag">Oracle SQL</span>
-          <span class="tag">SQL Server</span>
-        </div>
-      </div>
-
-      <div class="skills-group">
-        <div class="skills-group-title">Big Data &amp; Distributed Systems</div>
-        <div class="tag-row">
-          <span class="tag tag-accent">Apache Spark / PySpark</span>
-          <span class="tag">Hadoop MapReduce</span>
-          <span class="tag">Apache Pig</span>
-          <span class="tag">HDFS</span>
-          <span class="tag">Azure Databricks</span>
-        </div>
-      </div>
-
-      <div class="skills-group">
-        <div class="skills-group-title">Data &amp; ML</div>
-        <div class="tag-row">
-          <span class="tag">ETL Pipelines</span>
-          <span class="tag">NLP (spaCy · TextBlob · VADER)</span>
-          <span class="tag">XGBoost</span>
-          <span class="tag">scikit-learn</span>
-          <span class="tag">Pandas</span>
-          <span class="tag">Power BI</span>
-          <span class="tag">RAG / Vector DBs</span>
-        </div>
-      </div>
-
-      <div class="skills-group">
-        <div class="skills-group-title">Cloud, DevOps &amp; Tooling</div>
-        <div class="tag-row">
-          <span class="tag">Microsoft Azure</span>
-          <span class="tag">Vercel</span>
-          <span class="tag">Docker</span>
-          <span class="tag">GitHub Actions / CI/CD</span>
-          <span class="tag">Playwright</span>
-          <span class="tag">Sentry</span>
-          <span class="tag">Stripe Connect</span>
-          <span class="tag">NextAuth.js</span>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ── Projects ───────────────────────────────────────── -->
-<section id="projects" class="section">
-  <div class="wide">
-    <div class="section-header">
-      <span class="section-num">03</span>
-      <h2 class="section-title">Selected projects</h2>
-    </div>
-    <div class="project-list fade-in">
-
-      <!-- SaaS Hotel -->
-      <div class="project-item">
-        <div class="project-top">
-          <div class="project-name">Full-Stack SaaS Hotel Reservation System</div>
-          <div class="project-period">Jan 2025 — Present</div>
-        </div>
-        <p class="project-desc">
-          Multi-tenant reservation platform built from scratch. Organizations get isolated data,
-          online booking, admin dashboards, and full payment infrastructure out of the box.
-        </p>
-        <ul class="project-bullets">
-          <li>Stripe Connect for marketplace payments — platform fees, payout routing, webhook-verified state transitions</li>
-          <li>Row-level security via Prisma ORM + Supabase policies for true multi-tenancy</li>
-          <li>Playwright E2E tests across booking, cancellation, admin, and payment flows</li>
-          <li>GitHub Actions CI/CD: lint → type-check → test → Vercel preview on every PR</li>
+  <!-- ── Nav ────────────────────────────────────────────── -->
+  <header>
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Krishna Garg</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="mailto:kgarg1675@gmail.com" class="nav-cta">Get in touch</a></li>
         </ul>
-        <div class="project-footer">
-          <div class="tag-row">
-            <span class="tag">Next.js</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">Prisma</span>
-            <span class="tag">Supabase</span>
-            <span class="tag">Stripe Connect</span>
-            <span class="tag">Playwright</span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── Hero ───────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-eyebrow">Available for full-time roles</div>
+      <h1 class="hero-name">Software<br />Engineer.</h1>
+      <p class="hero-desc">
+        I build <strong>full-stack web applications</strong> and <strong>data engineering pipelines</strong>
+        that ship to real users. BS/MS CS candidate at WPI with 3+ years of production experience
+        across 8+ deployed client apps.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-dark">See my work</a>
+        <a href="mailto:kgarg1675@gmail.com" class="btn btn-outline">kgarg1675@gmail.com</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">8+</div>
+          <div class="stat-label">Apps shipped</div>
+        </div>
+        <div>
+          <div class="stat-num">3.94</div>
+          <div class="stat-label">GPA at WPI</div>
+        </div>
+        <div>
+          <div class="stat-num">3+</div>
+          <div class="stat-label">Years experience</div>
+        </div>
+        <div>
+          <div class="stat-num">5</div>
+          <div class="stat-label">Major projects</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── About ──────────────────────────────────────────── -->
+  <section id="about" class="section">
+    <div class="wide">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2 class="section-title">About me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-body fade-in">
+          <p>
+            I'm a <strong>BS/MS Computer Science candidate at WPI</strong> (GPA 3.94) with hands-on experience
+            in distributed systems, big data processing, and production full-stack web development.
+          </p>
+          <p>
+            Through my freelance practice, I've designed and shipped <strong>8+ production applications</strong>
+            for hospitality, food service, and property management clients — handling everything
+            from database schema design to Stripe payment integration, CI/CD pipelines,
+            and E2E test coverage.
+          </p>
+          <p>
+            I'm comfortable owning projects end-to-end. I like working close to the problem,
+            writing code that's easy to change, and building things that actually get used.
+            Currently looking for a <strong>full-time software engineering role</strong> where I can
+            contribute from day one.
+          </p>
+        </div>
+        <div class="about-meta fade-in">
+          <div class="meta-item">
+            <div class="meta-label">Education</div>
+            <div class="meta-value">WPI — BS/MS Computer Science</div>
+            <div class="meta-sub">GPA 3.94 · Worcester, MA</div>
           </div>
-          <a href="https://github.com/ggcweb" class="project-link-out" target="_blank">GitHub ↗</a>
+          <div class="meta-item">
+            <div class="meta-label">Location</div>
+            <div class="meta-value">Worcester, MA</div>
+            <div class="meta-sub">Open to relocation</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Looking for</div>
+            <div class="meta-value">Full-time SWE roles</div>
+            <div class="meta-sub">Full-stack · Data Engineering · Backend</div>
+          </div>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- AI Literacy -->
-      <div class="project-item">
-        <div class="project-top">
-          <div class="project-name">AI Literacy Scoring Pipeline — WPI Major Qualifying Project</div>
-          <div class="project-period">Sep – Dec 2025</div>
-        </div>
-        <p class="project-desc">
-          End-to-end ML pipeline on Azure Databricks to evaluate AI literacy across ~1,900 users.
-          Medallion architecture (bronze → silver → gold) with PySpark for distributed computation.
-        </p>
-        <ul class="project-bullets">
-          <li>Engineered 15+ NLP behavioral features using spaCy, TextBlob, and VADER; trained an XGBoost classifier scoring users across 5 competency dimensions</li>
-          <li>Refactored ETL from full-load to incremental PySpark — cut runtime from <span class="exp-accent">30–40 min to 6 min</span> (&gt;80% reduction)</li>
-          <li>7 Power BI dashboards with dynamic DAX SWITCH measures for drill-down competency analysis and cohort comparisons</li>
-        </ul>
-        <div class="project-footer">
+  <!-- ── Skills ─────────────────────────────────────────── -->
+  <section id="skills" class="section">
+    <div class="wide">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Skills</h2>
+      </div>
+      <div class="fade-in">
+
+        <div class="skills-group">
+          <div class="skills-group-title">Languages</div>
           <div class="tag-row">
-            <span class="tag">PySpark</span>
-            <span class="tag">Azure Databricks</span>
-            <span class="tag">XGBoost</span>
-            <span class="tag">spaCy</span>
-            <span class="tag">Power BI</span>
+            <span class="tag tag-accent">TypeScript</span>
+            <span class="tag tag-accent">Python</span>
+            <span class="tag tag-accent">Java</span>
+            <span class="tag">JavaScript</span>
             <span class="tag">SQL</span>
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
+            <span class="tag">HTML / CSS</span>
           </div>
         </div>
-      </div>
 
-      <!-- Hadoop -->
-      <div class="project-item">
-        <div class="project-top">
-          <div class="project-name">Big Data Analytics — Hadoop MapReduce &amp; Apache Pig</div>
-          <div class="project-period">2025 – 2026</div>
-        </div>
-        <p class="project-desc">
-          8 multi-step MapReduce jobs in Java over a million-record social network dataset
-          hosted on HDFS — frequency analysis, Top-N ranking, relational joins, and temporal filtering.
-        </p>
-        <ul class="project-bullets">
-          <li>Optimized jobs with Combiners to reduce intermediate key-value pairs — Task E runtime cut from <span class="exp-accent">~99s to ~93s</span></li>
-          <li>Applied Distributed Cache to broadcast reference datasets, reducing reducer overhead and improving multi-node scalability</li>
-          <li>Rewrote equivalent queries in Apache Pig (Pig Latin) to validate results and compare tradeoffs with MapReduce</li>
-        </ul>
-        <div class="project-footer">
+        <div class="skills-group">
+          <div class="skills-group-title">Web</div>
           <div class="tag-row">
-            <span class="tag">Java</span>
-            <span class="tag">Hadoop</span>
-            <span class="tag">MapReduce</span>
+            <span class="tag tag-accent">Next.js</span>
+            <span class="tag tag-accent">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">tRPC</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">ShadCN</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <div class="skills-group-title">Databases &amp; ORMs</div>
+          <div class="tag-row">
+            <span class="tag tag-accent">PostgreSQL</span>
+            <span class="tag">Supabase</span>
+            <span class="tag">Prisma ORM</span>
+            <span class="tag">Drizzle ORM</span>
+            <span class="tag">Oracle SQL</span>
+            <span class="tag">SQL Server</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <div class="skills-group-title">Big Data &amp; Distributed Systems</div>
+          <div class="tag-row">
+            <span class="tag tag-accent">Apache Spark / PySpark</span>
+            <span class="tag">Hadoop MapReduce</span>
             <span class="tag">Apache Pig</span>
             <span class="tag">HDFS</span>
-            <span class="tag">JavaFX</span>
+            <span class="tag">Azure Databricks</span>
           </div>
         </div>
-      </div>
 
-      <!-- ChatVPC -->
-      <div class="project-item">
-        <div class="project-top">
-          <div class="project-name">ChatVPC — RAG Document Chatbot</div>
-          <div class="project-period">Sep – Dec 2024 · IQP, Venice, Italy</div>
-        </div>
-        <p class="project-desc">
-          Production RAG pipeline using Google Gemini embeddings and a vector store for
-          natural-language search over large PDF archives. Built for a Venice heritage institution.
-        </p>
-        <ul class="project-bullets">
-          <li>Reduced information retrieval time by <span class="exp-accent">70%</span> vs. manual search</li>
-          <li>PDF-to-podcast feature: chunk → summarize → synthesize audio from archival documents</li>
-        </ul>
-        <div class="project-footer">
+        <div class="skills-group">
+          <div class="skills-group-title">Data &amp; ML</div>
           <div class="tag-row">
-            <span class="tag">Python</span>
-            <span class="tag">Google Gemini API</span>
-            <span class="tag">RAG</span>
-            <span class="tag">Vector DB</span>
-            <span class="tag">Next.js</span>
+            <span class="tag">ETL Pipelines</span>
+            <span class="tag">NLP (spaCy · TextBlob · VADER)</span>
+            <span class="tag">XGBoost</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">RAG / Vector DBs</span>
           </div>
         </div>
-      </div>
 
-      <!-- BWH -->
-      <div class="project-item">
-        <div class="project-top">
-          <div class="project-name">Brigham &amp; Women's Hospital Kiosk Application</div>
-          <div class="project-period">Mar – May 2024 · WPI</div>
-        </div>
-        <p class="project-desc">
-          Hospital navigation and service kiosk built by an 11-person Agile team using
-          a monorepo architecture (Yarn Workspaces + Turbo).
-        </p>
-        <ul class="project-bullets">
-          <li>Led backend REST API development; reduced average response time by <span class="exp-accent">30 seconds</span> via query optimization and connection pooling</li>
-          <li>Managed monorepo with Yarn Workspaces + Turbo; wrote unit tests with Vitest</li>
-        </ul>
-        <div class="project-footer">
+        <div class="skills-group">
+          <div class="skills-group-title">Cloud, DevOps &amp; Tooling</div>
           <div class="tag-row">
-            <span class="tag">TypeScript</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">PostgreSQL</span>
-            <span class="tag">React</span>
+            <span class="tag">Microsoft Azure</span>
+            <span class="tag">Vercel</span>
             <span class="tag">Docker</span>
-            <span class="tag">Vitest</span>
+            <span class="tag">GitHub Actions / CI/CD</span>
+            <span class="tag">Playwright</span>
+            <span class="tag">Sentry</span>
+            <span class="tag">Stripe Connect</span>
+            <span class="tag">NextAuth.js</span>
           </div>
         </div>
+
       </div>
-
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ── Live Client Work ────────────────────────────────── -->
-<section class="section">
-  <div class="wide">
-    <div class="section-header">
-      <span class="section-num">04</span>
-      <h2 class="section-title">Live client work</h2>
-    </div>
-    <p style="color:var(--ink-2);font-size:0.95rem;line-height:1.7;margin-bottom:36px;max-width:620px;">
-      8+ production applications built and deployed for real clients across New Hampshire.
-      All running on Next.js + Vercel.
-    </p>
-    <div class="sites-grid fade-in">
+  <!-- ── Projects ───────────────────────────────────────── -->
+  <section id="projects" class="section">
+    <div class="wide">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Selected projects</h2>
+      </div>
+      <div class="project-list fade-in">
 
-      <a href="https://crawford-notch.vercel.app" target="_blank" class="site-card">
-        <div class="site-top">
-          <span class="site-name">Crawford Notch Campground</span>
-          <span class="site-arrow">↗</span>
-        </div>
-        <p class="site-desc">Campground management site with live reservation flows, employee scheduling, and integrated payroll tooling.</p>
-        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Reservations</span><span class="tag">Scheduling</span></div>
-      </a>
-
-      <a href="https://saco-river-motor-lodge.vercel.app" target="_blank" class="site-card">
-        <div class="site-top">
-          <span class="site-name">Saco River Motor Lodge</span>
-          <span class="site-arrow">↗</span>
-        </div>
-        <p class="site-desc">Hospitality site for a motor lodge property with booking information and guest-facing content.</p>
-        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Hospitality</span></div>
-      </a>
-
-      <a href="https://wm-cottages.vercel.app" target="_blank" class="site-card">
-        <div class="site-top">
-          <span class="site-name">WM Cottages</span>
-          <span class="site-arrow">↗</span>
-        </div>
-        <p class="site-desc">Property management and rental site for a cottage rental business.</p>
-        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Property Mgmt</span></div>
-      </a>
-
-      <a href="https://official-res-software.vercel.app" target="_blank" class="site-card">
-        <div class="site-top">
-          <span class="site-name">Reservation System</span>
-          <span class="site-arrow">↗</span>
-        </div>
-        <p class="site-desc">Full-stack reservation platform mockup with admin dashboard and booking management.</p>
-        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">SaaS</span><span class="tag">Admin</span></div>
-      </a>
-
-      <a href="https://exit-28-pizza.vercel.app" target="_blank" class="site-card">
-        <div class="site-top">
-          <span class="site-name">Exit 28 Pizza</span>
-          <span class="site-arrow">↗</span>
-        </div>
-        <p class="site-desc">Restaurant website for a local pizza shop with menu and contact information.</p>
-        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Food Service</span></div>
-      </a>
-
-      <a href="https://pnb-deli-eff.vercel.app" target="_blank" class="site-card">
-        <div class="site-top">
-          <span class="site-name">PNB Deli</span>
-          <span class="site-arrow">↗</span>
-        </div>
-        <p class="site-desc">Deli and food service website with menu, hours, and location information.</p>
-        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Food Service</span></div>
-      </a>
-
-      <a href="https://loyalty-program-opal.vercel.app" target="_blank" class="site-card">
-        <div class="site-top">
-          <span class="site-name">Guest Loyalty Program</span>
-          <span class="site-arrow">↗</span>
-        </div>
-        <p class="site-desc">Role-based loyalty and rewards system with real-time points tracking and in-person validation — improved guest engagement by 50%.</p>
-        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Auth</span><span class="tag">Real-time</span></div>
-      </a>
-
-      <a href="https://merrill-website.vercel.app" target="_blank" class="site-card">
-        <div class="site-top">
-          <span class="site-name">Merrill</span>
-          <span class="site-arrow">↗</span>
-        </div>
-        <p class="site-desc">Business website with modern design and content management.</p>
-        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Business</span></div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<!-- ── Experience ──────────────────────────────────────── -->
-<section id="experience" class="section">
-  <div class="wide">
-    <div class="section-header">
-      <span class="section-num">05</span>
-      <h2 class="section-title">Experience</h2>
-    </div>
-    <div class="exp-list fade-in">
-
-      <div class="exp-item">
-        <div class="exp-meta">
-          <div class="exp-company">Garg Web Development</div>
-          <div class="exp-period">Feb 2023 — Present</div>
-          <div class="exp-location">Remote · github.com/ggcweb</div>
-        </div>
-        <div class="exp-body">
-          <div class="exp-role">Freelance Software Developer</div>
-          <ul class="exp-bullets">
-            <li>Designed, built, and deployed <span class="exp-accent">8+ production web apps</span> for hospitality, food service, and property management clients across NH using Next.js, TypeScript, PostgreSQL, Supabase, and Vercel</li>
-            <li>Architected a multi-tenant SaaS hotel reservation platform with Stripe Connect, subscription billing, Playwright E2E testing, Sentry error monitoring, and GitHub Actions CI/CD</li>
-            <li>Built a guest loyalty and rewards system with role-based auth and real-time points tracking — improved engagement by <span class="exp-accent">50%</span></li>
-            <li>Increased average client web traffic by <span class="exp-accent">40%</span> through technical SEO, SSR with Next.js, and Core Web Vitals optimization</li>
-            <li>Created a reusable project scaffold adopted across all client projects, cutting setup time by <span class="exp-accent">~70%</span></li>
+        <!-- SaaS Hotel -->
+        <div class="project-item">
+          <div class="project-top">
+            <div class="project-name">Full-Stack SaaS Hotel Reservation System</div>
+            <div class="project-period">Jan 2025 — Present</div>
+          </div>
+          <p class="project-desc">
+            Multi-tenant reservation platform built from scratch. Organizations get isolated data,
+            online booking, admin dashboards, and full payment infrastructure out of the box.
+          </p>
+          <ul class="project-bullets">
+            <li>Stripe Connect for marketplace payments — platform fees, payout routing, webhook-verified state
+              transitions</li>
+            <li>Row-level security via Prisma ORM + Supabase policies for true multi-tenancy</li>
+            <li>Playwright E2E tests across booking, cancellation, admin, and payment flows</li>
+            <li>GitHub Actions CI/CD: lint → type-check → test → Vercel preview on every PR</li>
           </ul>
+          <div class="project-footer">
+            <div class="tag-row">
+              <span class="tag">Next.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Prisma</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">Stripe Connect</span>
+              <span class="tag">Playwright</span>
+            </div>
+            <a href="https://www.gargreservations.com" class="project-link-out" target="_blank">Site ↗</a>
+          </div>
         </div>
-      </div>
 
-      <div class="exp-item">
-        <div class="exp-meta">
-          <div class="exp-company">The Echo Group</div>
-          <div class="exp-period">Mar 2021 — Feb 2022</div>
-          <div class="exp-location">North Conway, NH</div>
-        </div>
-        <div class="exp-body">
-          <div class="exp-role">Junior Software Engineer</div>
-          <ul class="exp-bullets">
-            <li>Developed RESTful APIs and relational database schemas using Oracle SQL and JavaScript to replace legacy paper-based client intake workflows</li>
-            <li>Reduced data lookup time by <span class="exp-accent">15%</span> through query optimization and strategic database indexing</li>
-            <li>Delivered user-facing digital forms that improved usability scores and reduced data entry errors</li>
+        <!-- AI Literacy -->
+        <div class="project-item">
+          <div class="project-top">
+            <div class="project-name">AI Literacy Scoring Pipeline — WPI Major Qualifying Project</div>
+            <div class="project-period">Sep – Dec 2025</div>
+          </div>
+          <p class="project-desc">
+            End-to-end ML pipeline on Azure Databricks to evaluate AI literacy across ~1,900 users.
+            Medallion architecture (bronze → silver → gold) with PySpark for distributed computation.
+          </p>
+          <ul class="project-bullets">
+            <li>Engineered 15+ NLP behavioral features using spaCy, TextBlob, and VADER; trained an XGBoost classifier
+              scoring users across 5 competency dimensions</li>
+            <li>Refactored ETL from full-load to incremental PySpark — cut runtime from <span class="exp-accent">30–40
+                min to 6 min</span> (&gt;80% reduction)</li>
+            <li>7 Power BI dashboards with dynamic DAX SWITCH measures for drill-down competency analysis and cohort
+              comparisons</li>
           </ul>
+          <div class="project-footer">
+            <div class="tag-row">
+              <span class="tag">PySpark</span>
+              <span class="tag">Azure Databricks</span>
+              <span class="tag">XGBoost</span>
+              <span class="tag">spaCy</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hadoop -->
+        <div class="project-item">
+          <div class="project-top">
+            <div class="project-name">Big Data Analytics — Hadoop MapReduce &amp; Apache Pig</div>
+            <div class="project-period">2025 – 2026</div>
+          </div>
+          <p class="project-desc">
+            8 multi-step MapReduce jobs in Java over a million-record social network dataset
+            hosted on HDFS — frequency analysis, Top-N ranking, relational joins, and temporal filtering.
+          </p>
+          <ul class="project-bullets">
+            <li>Optimized jobs with Combiners to reduce intermediate key-value pairs — Task E runtime cut from <span
+                class="exp-accent">~99s to ~93s</span></li>
+            <li>Applied Distributed Cache to broadcast reference datasets, reducing reducer overhead and improving
+              multi-node scalability</li>
+            <li>Rewrote equivalent queries in Apache Pig (Pig Latin) to validate results and compare tradeoffs with
+              MapReduce</li>
+          </ul>
+          <div class="project-footer">
+            <div class="tag-row">
+              <span class="tag">Java</span>
+              <span class="tag">Hadoop</span>
+              <span class="tag">MapReduce</span>
+              <span class="tag">Apache Pig</span>
+              <span class="tag">HDFS</span>
+              <span class="tag">JavaFX</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ChatVPC -->
+        <div class="project-item">
+          <div class="project-top">
+            <div class="project-name">ChatVPC — RAG Document Chatbot</div>
+            <div class="project-period">Sep – Dec 2024 · IQP, Venice, Italy</div>
+          </div>
+          <p class="project-desc">
+            Production RAG pipeline using Google Gemini embeddings and a vector store for
+            natural-language search over large PDF archives. Built for a Venice heritage institution.
+          </p>
+          <ul class="project-bullets">
+            <li>Reduced information retrieval time by <span class="exp-accent">70%</span> vs. manual search</li>
+            <li>PDF-to-podcast feature: chunk → summarize → synthesize audio from archival documents</li>
+          </ul>
+          <div class="project-footer">
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Google Gemini API</span>
+              <span class="tag">RAG</span>
+              <span class="tag">Vector DB</span>
+              <span class="tag">Next.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BWH -->
+        <div class="project-item">
+          <div class="project-top">
+            <div class="project-name">Brigham &amp; Women's Hospital Kiosk Application</div>
+            <div class="project-period">Mar – May 2024 · WPI</div>
+          </div>
+          <p class="project-desc">
+            Hospital navigation and service kiosk built by an 11-person Agile team using
+            a monorepo architecture (Yarn Workspaces + Turbo).
+          </p>
+          <ul class="project-bullets">
+            <li>Led backend REST API development; reduced average response time by <span class="exp-accent">30
+                seconds</span> via query optimization and connection pooling</li>
+            <li>Managed monorepo with Yarn Workspaces + Turbo; wrote unit tests with Vitest</li>
+          </ul>
+          <div class="project-footer">
+            <div class="tag-row">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">React</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Vitest</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Live Client Work ────────────────────────────────── -->
+  <section class="section">
+    <div class="wide">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Live client work</h2>
+      </div>
+      <p style="color:var(--ink-2);font-size:0.95rem;line-height:1.7;margin-bottom:36px;max-width:620px;">
+        8+ production applications built and deployed for real clients across New Hampshire.
+        All running on Next.js + Vercel.
+      </p>
+      <div class="sites-grid fade-in">
+
+        <a href="https://crawford-notch.vercel.app" target="_blank" class="site-card">
+          <div class="site-top">
+            <span class="site-name">Crawford Notch Campground</span>
+            <span class="site-arrow">↗</span>
+          </div>
+          <p class="site-desc">Campground management site with live reservation flows, employee scheduling, and
+            integrated payroll tooling.</p>
+          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Reservations</span><span
+              class="tag">Scheduling</span></div>
+        </a>
+
+        <a href="https://www.sacoriverlodgeandsuites.com/" target="_blank" class="site-card">
+          <div class="site-top">
+            <span class="site-name">Saco River Motor Lodge</span>
+            <span class="site-arrow">↗</span>
+          </div>
+          <p class="site-desc">Hospitality site for a motor lodge property with booking information and guest-facing
+            content.</p>
+          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Hospitality</span></div>
+        </a>
+
+        <a href="www.wmcottage.com" target="_blank" class="site-card">
+          <div class="site-top">
+            <span class="site-name">WM Cottages</span>
+            <span class="site-arrow">↗</span>
+          </div>
+          <p class="site-desc">Property management and rental site for a cottage rental business.</p>
+          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Property Mgmt</span></div>
+        </a>
+
+        <a href="gargreservations.com" target="_blank" class="site-card">
+          <div class="site-top">
+            <span class="site-name">Reservation System</span>
+            <span class="site-arrow">↗</span>
+          </div>
+          <p class="site-desc">Full-stack reservation platform mockup with admin dashboard and booking management.</p>
+          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">SaaS</span><span
+              class="tag">Admin</span></div>
+        </a>
+
+        <a href="https://www.exit28pizzacampton.com/" target="_blank" class="site-card">
+          <div class="site-top">
+            <span class="site-name">Exit 28 Pizza</span>
+            <span class="site-arrow">↗</span>
+          </div>
+          <p class="site-desc">Restaurant website for a local pizza shop with menu and contact information.</p>
+          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Food Service</span></div>
+        </a>
+
+        <a href="alohaeats-effingham.com" target="_blank" class="site-card">
+          <div class="site-top">
+            <span class="site-name">PNB Deli</span>
+            <span class="site-arrow">↗</span>
+          </div>
+          <p class="site-desc">Deli and food service website with menu, hours, and location information.</p>
+          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Food Service</span></div>
+        </a>
+
+        <a href="https://mfiloyalty.com/" target="_blank" class="site-card">
+          <div class="site-top">
+            <span class="site-name">Guest Loyalty Program</span>
+            <span class="site-arrow">↗</span>
+          </div>
+          <p class="site-desc">Role-based loyalty and rewards system with real-time points tracking and in-person
+            validation — improved guest engagement by 50%.</p>
+          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Auth</span><span
+              class="tag">Real-time</span></div>
+        </a>
+
+        <a href="https://merrill-website.vercel.app" target="_blank" class="site-card">
+          <div class="site-top">
+            <span class="site-name">Merrill Farm Inn</span>
+            <span class="site-arrow">↗</span>
+          </div>
+          <p class="site-desc">Business website with modern design and content management.</p>
+          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Business</span></div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Experience ──────────────────────────────────────── -->
+  <section id="experience" class="section">
+    <div class="wide">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <div class="exp-list fade-in">
+
+        <div class="exp-item">
+          <div class="exp-meta">
+            <div class="exp-company">Garg Web Development</div>
+            <div class="exp-period">Feb 2023 — Present</div>
+            <div class="exp-location">Remote · github.com/ggcweb</div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-role">Freelance Software Developer</div>
+            <ul class="exp-bullets">
+              <li>Designed, built, and deployed <span class="exp-accent">8+ production web apps</span> for hospitality,
+                food service, and property management clients across NH using Next.js, TypeScript, PostgreSQL, Supabase,
+                and Vercel</li>
+              <li>Architected a multi-tenant SaaS hotel reservation platform with Stripe Connect, subscription billing,
+                Playwright E2E testing, Sentry error monitoring, and GitHub Actions CI/CD</li>
+              <li>Built a guest loyalty and rewards system with role-based auth and real-time points tracking — improved
+                engagement by <span class="exp-accent">50%</span></li>
+              <li>Increased average client web traffic by <span class="exp-accent">40%</span> through technical SEO, SSR
+                with Next.js, and Core Web Vitals optimization</li>
+              <li>Created a reusable project scaffold adopted across all client projects, cutting setup time by <span
+                  class="exp-accent">~70%</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-meta">
+            <div class="exp-company">The Echo Group</div>
+            <div class="exp-period">Mar 2021 — Feb 2022</div>
+            <div class="exp-location">North Conway, NH</div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-role">Junior Software Engineer</div>
+            <ul class="exp-bullets">
+              <li>Developed RESTful APIs and relational database schemas using Oracle SQL and JavaScript to replace
+                legacy paper-based client intake workflows</li>
+              <li>Reduced data lookup time by <span class="exp-accent">15%</span> through query optimization and
+                strategic database indexing</li>
+              <li>Delivered user-facing digital forms that improved usability scores and reduced data entry errors</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Education ───────────────────────────────────────── -->
+  <section class="section">
+    <div class="wide">
+      <div class="section-header">
+        <span class="section-num">06</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="edu-card fade-in">
+        <div>
+          <div class="edu-school-name">Worcester Polytechnic Institute</div>
+          <div class="edu-degree">BS / MS Computer Science (combined program)</div>
+          <div class="edu-details">Worcester, MA · MS expected 2026</div>
+        </div>
+        <div class="edu-gpa-block">
+          <div class="edu-gpa">3.94</div>
+          <div class="edu-gpa-label">GPA</div>
         </div>
       </div>
-
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ── Education ───────────────────────────────────────── -->
-<section class="section">
-  <div class="wide">
-    <div class="section-header">
-      <span class="section-num">06</span>
-      <h2 class="section-title">Education</h2>
-    </div>
-    <div class="edu-card fade-in">
-      <div>
-        <div class="edu-school-name">Worcester Polytechnic Institute</div>
-        <div class="edu-degree">BS / MS Computer Science (combined program)</div>
-        <div class="edu-details">Worcester, MA · MS expected 2026</div>
-      </div>
-      <div class="edu-gpa-block">
-        <div class="edu-gpa">3.94</div>
-        <div class="edu-gpa-label">GPA</div>
+  <!-- ── Contact ─────────────────────────────────────────── -->
+  <section id="contact">
+    <div class="wide">
+      <h2 class="contact-heading fade-in">Let's talk.</h2>
+      <p class="contact-sub fade-in">
+        I'm actively looking for full-time roles. If you're building something interesting or
+        have a position that fits — I'd love to hear from you.
+      </p>
+      <div class="contact-row fade-in">
+        <a href="mailto:kgarg1675@gmail.com" class="contact-chip">✉ kgarg1675@gmail.com</a>
+        <a href="https://linkedin.com/in/kgarg9" class="contact-chip" target="_blank">LinkedIn ↗</a>
+        <a href="https://github.com/kgkhs001" class="contact-chip" target="_blank">GitHub (personal) ↗</a>
+        <a href="https://github.com/ggcweb" class="contact-chip" target="_blank">GitHub (freelance) ↗</a>
+        <a href="tel:6036626174" class="contact-chip">603-662-6174</a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ── Contact ─────────────────────────────────────────── -->
-<section id="contact">
-  <div class="wide">
-    <h2 class="contact-heading fade-in">Let's talk.</h2>
-    <p class="contact-sub fade-in">
-      I'm actively looking for full-time roles. If you're building something interesting or
-      have a position that fits — I'd love to hear from you.
-    </p>
-    <div class="contact-row fade-in">
-      <a href="mailto:kgarg1675@gmail.com" class="contact-chip">✉ kgarg1675@gmail.com</a>
-      <a href="https://linkedin.com/in/kgarg9" class="contact-chip" target="_blank">LinkedIn ↗</a>
-      <a href="https://github.com/kgkhs001" class="contact-chip" target="_blank">GitHub (personal) ↗</a>
-      <a href="https://github.com/ggcweb" class="contact-chip" target="_blank">GitHub (freelance) ↗</a>
-      <a href="tel:6036626174" class="contact-chip">603-662-6174</a>
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-name">Krishna Garg</span>
+      <span class="footer-copy">Worcester, MA · kgarg1675@gmail.com</span>
     </div>
-  </div>
-</section>
+  </footer>
 
-<!-- ── Footer ──────────────────────────────────────────── -->
-<footer>
-  <div class="footer-inner">
-    <span class="footer-name">Krishna Garg</span>
-    <span class="footer-copy">Worcester, MA · kgarg1675@gmail.com</span>
-  </div>
-</footer>
-
-<script>
-  // Subtle scroll reveal
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add('visible');
-        observer.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.08 });
-  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-</script>
+  <script>
+    // Subtle scroll reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
 </body>
+
 </html>
