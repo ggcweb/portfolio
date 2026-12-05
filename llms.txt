@@ -1,0 +1,55 @@
+# Krishna Garg: Software Engineer
+
+> Krishna Garg is a full-stack and data engineer finishing a combined BS/MS in Computer Science at Worcester Polytechnic Institute (WPI, GPA 3.94), with 3+ years of production experience and 8+ deployed client applications. He builds in TypeScript, Next.js, React, Node, Python, PostgreSQL/Supabase and Azure, and is the founder-engineer of Kanha, a multi-tenant hotel management SaaS running in production. He is looking for a full-time, fully remote software engineering role (full-stack, backend or data engineering).
+
+Base URL: https://krishna-portfolio-taupe.vercel.app/
+
+### Why hire Krishna
+
+- He ships production software end to end. Kanha (gargreservations.com) is a multi-tenant SaaS he designed and built from scratch, live in production at a working hotel property: Stripe Connect payments, Supabase/Postgres row-level security for tenant isolation, Booking.com and Expedia channel sync, Playwright end-to-end tests and GitHub Actions CI/CD to Vercel.
+- He has data engineering depth as well as product skills: an Azure Databricks / PySpark ML pipeline that cut ETL runtime from 30–40 minutes to 6, plus Hadoop MapReduce and Apache Pig work at million-record scale.
+- He owns outcomes for real clients: 8+ production web apps for hospitality, food service and property management businesses in New Hampshire, raising average client web traffic about 40% through technical SEO, server rendering and Core Web Vitals work.
+
+### Lead projects
+
+- Kanha, multi-tenant hotel PMS SaaS (2025–present): reservations, tape chart, Stripe Connect marketplace payments with webhook-verified state transitions, OTA channel manager via Channex, smart-lock door codes, subscription billing, Sentry monitoring. An AI voice concierge that answers the front-desk phone is in development.
+- AI Literacy Scoring Pipeline, WPI Major Qualifying Project (Sep–Dec 2025): medallion-architecture (bronze/silver/gold) ML pipeline on Azure Databricks scoring AI literacy for about 1,900 users; 15+ NLP features (spaCy, TextBlob, VADER), an XGBoost classifier across 5 competency dimensions, incremental PySpark ETL (30–40 min → 6 min), and 7 Power BI dashboards.
+- ChatVPC, RAG document chatbot (Sep–Dec 2024, Venice, Italy): retrieval-augmented search over large PDF archives for a Venice heritage institution using Google Gemini embeddings and a vector store; cut information retrieval time about 70%, plus a PDF-to-podcast feature.
+- Brigham and Women's Hospital kiosk application (Mar–May 2024, WPI): backend lead on an 11-person Agile team; REST API in a Yarn Workspaces + Turbo monorepo, Vitest tests, and response time cut by about 30 seconds through query optimization and connection pooling.
+
+### Experience
+
+- Freelance Software Developer, Garg Web Development (remote, present): designs, builds and deploys production web apps for New Hampshire businesses with Next.js, TypeScript, PostgreSQL, Supabase and Vercel; built a guest loyalty and rewards system that improved engagement about 50%; created a reusable project scaffold that cut setup time about 70%.
+- Junior Software Engineer, The Echo Group (Mar 2021–Feb 2022, North Conway, NH): REST APIs and relational schemas in Oracle SQL and JavaScript replacing paper client-intake workflows; data lookup time cut 15% through query optimization and indexing.
+
+### Skills
+
+- Languages: TypeScript, JavaScript, Python, Java, SQL, C++
+- Web: Next.js, React, Node.js, Express, tRPC, Flask, Tailwind CSS
+- Data: PostgreSQL, Supabase, Prisma, Drizzle, Oracle SQL, SQL Server; Apache Spark/PySpark, Hadoop, Azure Databricks, Power BI
+- ML/AI: XGBoost, scikit-learn, pandas, NLP (spaCy, VADER), RAG and vector databases
+- Cloud and tooling: Microsoft Azure, Vercel, Docker, GitHub Actions, Playwright, Sentry, Stripe Connect
+
+### Contact
+
+Email kgarg1675@gmail.com. Based in New Hampshire (US Eastern time), open to fully remote roles.
+
+## Profile
+
+- [Portfolio](https://krishna-portfolio-taupe.vercel.app/): Projects, experience, skills and contact
+- [LinkedIn](https://linkedin.com/in/kgarg9)
+- [GitHub (personal)](https://github.com/kgkhs001)
+- [GitHub (client work)](https://github.com/ggcweb)
+
+## Live work
+
+- [Kanha](https://gargreservations.com/): Multi-tenant hotel management SaaS he founded and built
+- [Merrill Farm Inn](https://merrillfarminn.com): Client site for a historic North Conway inn
+- [White Mountain Cottages](https://www.wmcottage.com): Cabin rental site with direct booking on Kanha
+- [Crawford Notch Campground](https://crawfordnotchcamping.com): Campground site with reservation flows
+- [Saco River Motor Lodge](https://www.sacoriverlodgeandsuites.com/): Hospitality client site
+- [Exit 28 Pizza](https://www.exit28pizzacampton.com/): Restaurant client site
+
+## Optional
+
+- [Email Krishna](mailto:kgarg1675@gmail.com)
