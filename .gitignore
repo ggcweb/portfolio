@@ -7,3 +7,4 @@ info/
 objects/
 refs/
 index.lock
+.vercel
